@@ -1,4 +1,4 @@
-# 🚗 EV Market Segmentation Analysis - Feynn Labs Internship
+# 🚗 EV Market Segmentation Analysis 
 
 This project was developed as part of my internship at **Feynn Labs Consultancy Services**, where I performed **market segmentation** analysis in the **Electric Vehicle (EV)** sector in India.
 
@@ -72,11 +72,6 @@ To understand consumer segments within the EV market using clustering and segmen
 
 
 
-## 🧑‍💻 Author
 
-**Kancharla Sindhupriya**
-📧 [sindhupriyakancharla04@gmail.com](mailto:sindhupriyakancharla04@gmail.com)
-💼 [LinkedIn](https://www.linkedin.com/in/sindhu-priya-kancharla-0b6666217/)
-🌐 [GitHub Profile](https://github.com/KancharlaSindhupriya)
 
 
